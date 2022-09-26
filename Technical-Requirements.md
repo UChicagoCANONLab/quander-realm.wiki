@@ -1,7 +1,4 @@
 # Code Related Requirements
->**Navigation**\
-[Back to Technical Reqs](technical-requirements)\
-[Next Section - In Engine Reqs](#in-engine-requirements)
 
 # Namespaces
 
