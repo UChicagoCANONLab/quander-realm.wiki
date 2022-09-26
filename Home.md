@@ -1,6 +1,6 @@
 # Welcome!
 
-You should find all the info related to [getting started](getting-started) and working on the project here. Use the `right side bar` to navigate sections.
+You should find all the info related to [getting started](#getting-started) and working on the project here. Use the `right side bar` to navigate sections.
 
 > Maintaining this is going to be an ongoing process so if you need something added here or for us to answer any questions, let us know.
 
@@ -12,8 +12,8 @@ You should find all the info related to [getting started](getting-started) and w
 - [Branching Strategy](branching-strategy) - Info about what branches to pull, merge, work on, and push
 - [Technical Requirements](technical-requirements) - Guidelines to follow to make sure the game runs smoothly and without affecting each other's minigames.
 
-## Getting Started
-# Overview
+# Getting Started
+## Overview
 
 At the end of this process, you would have the Quander Realm project cloned, our latest changes and your game coexisting in the same unity project on your own branch, and be set up in the project's workflow to be able to continue working on your game without it affecting Filament's code or the code of other student dev teams.
 
