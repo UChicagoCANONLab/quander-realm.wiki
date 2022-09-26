@@ -37,7 +37,7 @@ This is how it must be implemented in each minigame so a player can collect all 
 
 > **Note**: Make sure you have the latest changes and content by following steps 1 and 2 from the above list under the section "From the Debug Panel".
 
-> See page [Reward System Delegates](api-documentation/reward-system-delegates "Reward System Delegates") for more details.
+> See page [Reward System Delegates](reward-system-delegates "Reward System Delegates") for more details.
 
 Use the event **CollectAndDisplayReward** to give the player a reward.
 
