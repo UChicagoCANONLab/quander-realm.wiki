@@ -33,7 +33,7 @@ namespace Blackbox
 
 The Context Image is an image that occasionally appears during a dialogue sequence.
 
-![Example_ApproxMax_620x470](uploads/0180546ea7b658db1481080f21675146/Example_ApproxMax_620x470.png)
+![Example_ApproxMax_620x470](https://user-images.githubusercontent.com/40735546/192315945-3739c28b-81b6-4709-b24f-1b1ba00f23cc.png)
 
 Context Images appear as supplemental images alongside a specific piece or pieces of dialogue in a dialogue sequence.
 
@@ -208,8 +208,7 @@ A template .PSD file for mocking up your game to-scale can be found in the share
 ## Canvas
 
 If you are setting up a Canvas for your game, these are the recommended settings:
-
-![SupportingMultipleResolutions01](uploads/aa54a0c1edf4a186466bcad5d8aa2e01/SupportingMultipleResolutions01.gif)
+![SupportingMultipleResolutions01](https://user-images.githubusercontent.com/40735546/192315841-9761febc-7bb0-4f8e-a950-11c2b93c7289.gif)
 
 ### Component: Canvas
 
