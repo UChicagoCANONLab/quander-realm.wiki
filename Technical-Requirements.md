@@ -27,9 +27,6 @@ namespace Blackbox
     }
 }
 ```
->**Navigation**\
-[Back to Technical Reqs](technical-requirements)\
-[Next Section - In Engine Reqs](#in-engine-requirements)
 
 # Dialogue UI's Context Image Requirements
 ### **What is the Dialogue UI Context Image?**
@@ -104,11 +101,6 @@ Below is a nice, large size that is also guaranteed to not clip into the charact
 
 * Widths can exceed 620px -- HOWEVER, any image wider than 620px should make sure the height of that image **does not** exceed 330px
 * With the above in mind, the maximum width should not exceed 730px
-
-# > **Navigation**\
-> [Back to Technical Reqs](technical-requirements)\
-> [Previous Section - Code Related Reqs](#code-related-requirements)\
-> [Next Section - Responsive Design and Canvas Setup Recs](technical-requirements/responsive-design-and-canvas-setup-recommendations)
 
 # Folder Structure
 
@@ -198,16 +190,7 @@ Wherever necessary, assets must be named as such:
   * BB_Settings_UI_Button_Green
 * Try to have only one file type per folder. Use `Textures/Trees`, `Models/Trees` and not `Trees/Textures`, `Trees/Models`. That way its easy to set up root directories for the different software involved, for example, Substance Painter would always be set to save to the `Textures` directory.
 
-> **Navigation**\
-> [Back to Technical Reqs](technical-requirements)\
-> [Previous Section - Code Related Reqs](code-related-requirements)\
-> [Next Section - Responsive Design and Canvas Setup Recs](responsive-design-and-canvas-setup-recommendations)
-
 # Responsive Design and Canvas Setup Recommendations
-> **Navigation**\
-> [Back to Technical Reqs](technical-requirements)\
-> [Previous Section - In Engine Reqs](#in-engine-requirements)\
-> [Next Section - Testing Reqs](#testing-requirements)
 
 ## Art Prep
 
@@ -274,8 +257,3 @@ While you can build to and set the Canvas Scaler to 1920x1080, this would set th
   * This component handles scaling behavior across different aspect ratios for anything in this Canvas
 - **Graphic Raycaster**
   * This component allows anything handled by this Canvas the ability to detect taps/clicks
-
-> **Navigation**\
-> [Back to Technical Reqs](technical-requirements)\
-> [Previous Section - In Engine Reqs](#in-engine-requirements)\
-> [Next Section - Testing Reqs](#testing-requirements)
