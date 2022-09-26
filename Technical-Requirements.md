@@ -105,7 +105,7 @@ Below is a nice, large size that is also guaranteed to not clip into the charact
 # Folder Structure
 
 Within each minigame's branch, the folder structure should look something like this:\
-![fstruct](uploads/60e4d7bb31cb867116d2cd186cbf7928/fstruct.PNG)
+![fstruct](https://user-images.githubusercontent.com/40735546/192316101-03b12069-1249-4063-81bf-2510c60fa683.png)
 
 Where there exists a `_Wrapper` folder for all _Wrapper assets_ and a `BlackBox` folder where _all_ the code and assets for the BlackBox game would go. (With some exceptions. See _Shared Unity Folders_ listed below)
 
@@ -128,13 +128,13 @@ Unity forces restrictions on some folders such as `StreamingAssets` and `Package
 - It is recommended that devs don't use `StreamingAssets` so we can avoid mixing up assets between minigames but,
   * If it's essential for a minigame's features, assets must be under their own minigame subfolder under streaming assets and follow naming conventions
   * e.g. `BB_Cell` for a file related to the BlackBox minigame and `L_Maze` for a file related to the Labyrinth minigame)\
-    ![streaming](uploads/0f1a3a6b7f00ed6d12f3c57915e259ba/streaming.PNG)
+  ![streaming](https://user-images.githubusercontent.com/40735546/192316195-5b2c91a0-a480-41ac-86a5-9ee91d39657f.png)
 
 ### Packages
 
 - Has to exist at the same level as `Assets`.
 - External packages related to all minigames and the wrapper will go into the shared `Packages` folder.\
-  ![packages](uploads/39d8d90c4f70314e36ab472b22ba24fc/packages.PNG)
+![packages](https://user-images.githubusercontent.com/40735546/192316304-de4b3e7f-3410-4cbf-b4c5-5719f825df80.png)
 
 ### Resources
 
@@ -150,7 +150,7 @@ Some folders such as `TextMesh Pro` or files such as `Jenkinsfile` may also be p
 # Text and _TextMesh Pro (TMPro)_
 
 TextMesh Pro used to be a separate plugin but Unity has made it a native one and the primary format for text in the engine. All text in a minigame must use TextMesh Pro components in their prefabs or game objects instead of "text" components, because, apart from the many benefits and options TMPro offers, it also helps us with issues such as scaling for different devices, etc.\
-![txt-vs-tmp-ugui](uploads/aac0ba71fb5abb53208be0aa3831b734/txt-vs-tmp-ugui.png)
+![txt-vs-tmp-ugui](https://user-images.githubusercontent.com/40735546/192316394-14e9cd73-79e8-4609-9595-6e76a7bc2849.png)
 
 During development, you may have to create _TMPro assets_ and these must exist within your own minigame root folders rather than in the `TextMesh Pro` plugin folder.
 
