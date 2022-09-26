@@ -1,7 +1,7 @@
 # Code Related Requirements
 >**Navigation**\
 [Back to Technical Reqs](technical-requirements)\
-[Next Section - In Engine Reqs](technical-requirements/in-engine-requirements)
+[Next Section - In Engine Reqs](#in-engine-requirements)
 
 # Namespaces
 
@@ -29,7 +29,7 @@ namespace Blackbox
 ```
 >**Navigation**\
 [Back to Technical Reqs](technical-requirements)\
-[Next Section - In Engine Reqs](technical-requirements/in-engine-requirements)
+[Next Section - In Engine Reqs](#in-engine-requirements)
 
 # Dialogue UI's Context Image Requirements
 ### **What is the Dialogue UI Context Image?**
@@ -107,7 +107,7 @@ Below is a nice, large size that is also guaranteed to not clip into the charact
 
 # > **Navigation**\
 > [Back to Technical Reqs](technical-requirements)\
-> [Previous Section - Code Related Reqs](technical-requirements/code-related-requirements)\
+> [Previous Section - Code Related Reqs](#code-related-requirements)\
 > [Next Section - Responsive Design and Canvas Setup Recs](technical-requirements/responsive-design-and-canvas-setup-recommendations)
 
 # Folder Structure
@@ -200,14 +200,14 @@ Wherever necessary, assets must be named as such:
 
 > **Navigation**\
 > [Back to Technical Reqs](technical-requirements)\
-> [Previous Section - Code Related Reqs](technical-requirements/code-related-requirements)\
-> [Next Section - Responsive Design and Canvas Setup Recs](technical-requirements/responsive-design-and-canvas-setup-recommendations)
+> [Previous Section - Code Related Reqs](code-related-requirements)\
+> [Next Section - Responsive Design and Canvas Setup Recs](responsive-design-and-canvas-setup-recommendations)
 
 # Responsive Design and Canvas Setup Recommendations
 > **Navigation**\
 > [Back to Technical Reqs](technical-requirements)\
-> [Previous Section - In Engine Reqs](technical-requirements/in-engine-requirements)\
-> [Next Section - Testing Reqs](technical-requirements/testing-requirements)
+> [Previous Section - In Engine Reqs](#in-engine-requirements)\
+> [Next Section - Testing Reqs](#testing-requirements)
 
 ## Art Prep
 
@@ -277,5 +277,5 @@ While you can build to and set the Canvas Scaler to 1920x1080, this would set th
 
 > **Navigation**\
 > [Back to Technical Reqs](technical-requirements)\
-> [Previous Section - In Engine Reqs](technical-requirements/in-engine-requirements)\
-> [Next Section - Testing Reqs](technical-requirements/testing-requirements)
+> [Previous Section - In Engine Reqs](#in-engine-requirements)\
+> [Next Section - Testing Reqs](#testing-requirements)
