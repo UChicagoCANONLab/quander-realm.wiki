@@ -1,6 +1,6 @@
 # Welcome!
 
-You should find all the info related to [getting started](home/getting-started) and working on the project here. 
+You should find all the info related to [getting started](home/getting-started) and working on the project here. Use the `right side bar` to navigate sections.
 
 > Maintaining this is going to be an ongoing process so if you need something added here or for us to answer any questions, let us know.
 
