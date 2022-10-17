@@ -1,16 +1,18 @@
-## 1. UpdateMinigameSaveData
+## 1. UpdateMinigameSaveData / SaveMinigameResearchData
 
 #### Declaration
 
 `public static Action<Game, object> UpdateMinigameSaveData;`
+`public static Action<Game, object> SaveMinigameResearchData;`
 
 #### Usage
 
-Given a "Game" (enum representing each minigame), and a particular minigame's save file object, this delegate will update the player's main save file and upload the new data to the cloud.
+Given a "Game" (enum representing each minigame), and a particular minigame's save file object, these delegate will update the player's main save file and upload the new data to the cloud. `UpdateMinigameSaveData` saves game data and `SaveMinigameResearchData` saves research data. 
 
 #### Syntax
 
 `Wrapper.Events.UpdateMinigameSaveData?.Invoke(Game.BlackBox, BBSaveData);`
+`Wrapper.Events.SaveMinigameResearchData?.Invoke(Game.BlackBox, BBResearchData);`
 
 <details>
 <summary>BBSaveData class (for reference)</summary>
